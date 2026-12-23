@@ -1,16 +1,21 @@
-## Hi there 👋
+# Howdy, I'm VanillaAardvark26 📷
 
-<!--
-**VanillaAardvark26/VanillaAardvark26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Automating my home lab
 
-Here are some ideas to get you started:
+> Hi everyone! Currently learning Julia. Mostly HTML & CSS. Never far from space.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- performance
+- automation
+- TypeScript & Next.js
+- Python & Django
+- Swift & iOS
+- C#
+- PHP
+- JavaScript & React
+- TypeScript & Node.js
+- 📚 Learning Zig and Dart
+- 🧪 Exploring CSS
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
